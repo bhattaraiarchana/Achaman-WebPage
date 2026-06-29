@@ -1,0 +1,14 @@
+{
+  "name": "achaman-webpage",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Achaman Creative Solutions dynamic website foundation",
+  "main": "server/server.js",
+  "scripts": {
+    "start": "node server/server.js",
+    "dev": "node server/server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

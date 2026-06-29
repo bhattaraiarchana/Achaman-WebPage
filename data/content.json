@@ -1,0 +1,182 @@
+{
+  "site": {
+    "name": "Achaman Creative Solutions Pvt. Ltd.",
+    "tagline": "Education Development | Research | Training",
+    "email": "arcbhattarai11@gmail.com",
+    "phone": "+977 9848023682",
+    "location": "Kathmandu, Nepal",
+    "whatsappNumber": "9779848023682"
+  },
+  "home": {
+    "badge": "Education-development and academic support",
+    "heroTitle": "Strengthening education development in Nepal through training, research and collaboration.",
+    "heroSubtitle": "Achaman Creative Solutions supports teacher training, research, proposal writing, documentation and collaborative learning programs with NGOs, INGOs, local governments, schools, teachers, researchers and education stakeholders.",
+    "primaryCta": "View our programs",
+    "secondaryCta": "Get in touch",
+    "noticeCta": "Latest notices",
+    "impactStats": [
+      { "value": "10+", "label": "Years active" },
+      { "value": "7", "label": "Provinces served" },
+      { "value": "500+", "label": "Teachers trained" },
+      { "value": "30+", "label": "Institutions reached" }
+    ]
+  },
+  "about": {
+    "title": "About Achaman Creative Solutions",
+    "intro": "Achaman Creative Solutions Pvt. Ltd. is an education-development and academic-support organization based in Nepal.",
+    "whoWeAre": "Achaman supports teacher training, research, proposal writing, documentation, educational program design and collaborative learning programs for education stakeholders across Nepal.",
+    "mission": "To support stronger education systems through teacher capacity building, research-informed planning, proposal writing, documentation and collaborative learning programs.",
+    "vision": "Inclusive, reflective and locally responsive education practices led by capable teachers, institutions and learning communities across Nepal."
+  },
+  "services": [
+    {
+      "title": "Teacher Training & Capacity Building",
+      "description": "Practical training, reflective teaching support, facilitation skills and school-level professional development.",
+      "audience": "Teachers, school leaders, facilitators, municipalities, gaupalikas and education projects.",
+      "cta": "Request training support"
+    },
+    {
+      "title": "Research Support",
+      "description": "Study design, tools, field planning, qualitative/quantitative support, analysis guidance and reporting assistance.",
+      "audience": "Researchers, NGOs, INGOs, schools, local governments and academic teams.",
+      "cta": "Discuss research needs"
+    },
+    {
+      "title": "Proposal Writing & Documentation",
+      "description": "Concept notes, proposals, documentation frameworks, activity reports and partner-ready education-development materials.",
+      "audience": "NGOs, INGOs, local governments, schools and education-development partners.",
+      "cta": "Request proposal support"
+    },
+    {
+      "title": "Educational Program Design",
+      "description": "Context-sensitive program frameworks, learning outcomes, implementation plans and monitoring/documentation approaches.",
+      "audience": "Institutions building training, school improvement or community learning initiatives.",
+      "cta": "Plan a program"
+    },
+    {
+      "title": "Workshops & Academic Programs",
+      "description": "Short workshops, academic support sessions, writing clinics and collaborative learning events.",
+      "audience": "Teacher groups, schools, colleges, researchers and learning communities.",
+      "cta": "Organize a workshop"
+    },
+    {
+      "title": "Shikshak Sewa Aayog Preparation",
+      "description": "Learner-focused preparation support offered as one Achaman sub-program within broader academic-support work.",
+      "audience": "Candidates preparing for Shikshak Sewa Aayog exams and related academic support.",
+      "cta": "View programs"
+    }
+  ],
+  "notices": [
+    {
+      "title": "Teacher training collaboration notice",
+      "category": "Training",
+      "date": "2026-06-10",
+      "priority": "Urgent",
+      "message": "Placeholder notice for upcoming teacher capacity-building collaboration with schools and local governments.",
+      "targetPage": "programs.html",
+      "cta": "View program"
+    },
+    {
+      "title": "Research support orientation",
+      "category": "Research",
+      "date": "2026-06-18",
+      "priority": "Normal",
+      "message": "Placeholder announcement for research design, tools and documentation support sessions.",
+      "targetPage": "research-innovation.html",
+      "cta": "Learn more"
+    },
+    {
+      "title": "Proposal writing clinic",
+      "category": "Proposal Writing",
+      "date": "2026-06-25",
+      "priority": "Normal",
+      "message": "Placeholder notice for NGOs, INGOs and education partners seeking proposal-writing support.",
+      "targetPage": "research-innovation.html",
+      "cta": "See details"
+    }
+  ],
+  "programs": [
+    {
+      "status": "upcoming",
+      "title": "Teacher professional development series",
+      "category": "Teacher Training",
+      "partnerType": "Municipality / School",
+      "partnerOrganization": "To be announced",
+      "location": "Kathmandu",
+      "districtProvince": "Bagmati Province",
+      "date": "Upcoming",
+      "summary": "Placeholder for a practical teacher capacity-building program.",
+      "cta": "Request collaboration"
+    },
+    {
+      "status": "ongoing",
+      "title": "Research and documentation support",
+      "category": "Research",
+      "partnerType": "Education stakeholder",
+      "partnerOrganization": "Partner-led",
+      "location": "Field-based",
+      "districtProvince": "Nepal",
+      "date": "Ongoing",
+      "summary": "Placeholder for research design, field documentation and reporting support.",
+      "cta": "Learn more"
+    },
+    {
+      "status": "completed",
+      "title": "Shikshak Sewa support batch",
+      "category": "Shikshak Sewa",
+      "partnerType": "Learner group",
+      "partnerOrganization": "Internal sub-program",
+      "location": "Kathmandu",
+      "districtProvince": "Bagmati Province",
+      "date": "Completed",
+      "summary": "Placeholder for learner-focused support as one Achaman sub-program.",
+      "cta": "View notes"
+    }
+  ],
+  "gallery": [
+    {
+      "title": "Teacher training session",
+      "caption": "Placeholder for classroom-focused professional development.",
+      "category": "Teacher Training",
+      "location": "Kathmandu",
+      "date": "2026",
+      "relatedProgram": "Teacher Training"
+    },
+    {
+      "title": "Municipality education program",
+      "caption": "Placeholder for local government collaboration activities.",
+      "category": "Municipality Programs",
+      "location": "Bagmati Province",
+      "date": "2026",
+      "relatedProgram": "Capacity Building"
+    },
+    {
+      "title": "Research activity",
+      "caption": "Placeholder for field research and documentation moments.",
+      "category": "Research Activities",
+      "location": "Field site",
+      "date": "2026",
+      "relatedProgram": "Research Support"
+    }
+  ],
+  "team": [
+    {
+      "name": "Atma Ram Bhattarai",
+      "role": "Executive Director / Lead Researcher",
+      "bio": "MPhil in Education / PhD Scholar",
+      "status": "Active"
+    },
+    {
+      "name": "Girman Thapa",
+      "role": "Professional Development Support / Researcher",
+      "bio": "MPhil in Education",
+      "status": "Active"
+    },
+    {
+      "name": "Dr. Bhojraj Sharma Kafle",
+      "role": "Advisor / Quantitative Research Expert",
+      "bio": "PhD",
+      "status": "Active"
+    }
+  ]
+}

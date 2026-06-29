@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Achaman Admin</title>
+    <link rel="stylesheet" href="/admin/admin.css" />
+  </head>
+  <body>
+    <main class="admin-shell">
+      <section class="admin-header">
+        <div>
+          <span class="eyebrow">Achaman CMS</span>
+          <h1>Website Content Manager</h1>
+          <p>Edit public website content without touching code.</p>
+        </div>
+        <button id="logout-btn" class="ghost-btn" type="button" hidden>Log out</button>
+      </section>
+
+      <section id="setup-panel" class="panel" hidden>
+        <h2>Admin password required</h2>
+        <p>Set <code>ADMIN_PASSWORD</code> in the server environment before editing content.</p>
+      </section>
+
+      <section id="login-panel" class="panel">
+        <h2>Admin Login</h2>
+        <form id="login-form" class="stack-form">
+          <label>
+            Username
+            <input name="username" autocomplete="username" required />
+          </label>
+          <label>
+            Password
+            <input name="password" type="password" autocomplete="current-password" required />
+          </label>
+          <button class="primary-btn" type="submit">Log in</button>
+        </form>
+      </section>
+
+      <section id="editor-panel" class="editor-grid" hidden>
+        <aside class="panel nav-panel">
+          <button class="tab active" data-section="home" type="button">Home</button>
+          <button class="tab" data-section="about" type="button">About</button>
+          <button class="tab" data-section="services" type="button">Services</button>
+          <button class="tab" data-section="notices" type="button">Notices</button>
+          <button class="tab" data-section="programs" type="button">Programs</button>
+          <button class="tab" data-section="gallery" type="button">Gallery</button>
+          <button class="tab" data-section="team" type="button">Team</button>
+          <button class="tab" data-section="site" type="button">Contact</button>
+        </aside>
+        <section class="panel editor-panel">
+          <div class="editor-toolbar">
+            <div>
+              <h2 id="section-title">Home</h2>
+              <p id="section-help">Update public content, then save changes.</p>
+            </div>
+            <button id="save-btn" class="primary-btn" type="button">Save changes</button>
+          </div>
+          <div id="editor-root"></div>
+        </section>
+      </section>
+
+      <div id="toast" class="toast" role="status" hidden></div>
+    </main>
+    <script src="/admin/admin.js"></script>
+  </body>
+</html>
