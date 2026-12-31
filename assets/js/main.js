@@ -2,6 +2,7 @@
 
 // ---------- CONFIG (public contact links only) ----------
 const WHATSAPP_NUMBER = "9779848023682";
+const CONTACT_EMAIL = "arcbhattarai11@gmail.com";
 // TODO: add the official Facebook page URL only after it is verified; do not show broken public social links.
 const THEME_STORAGE_KEY = "achamanTheme";
 const LANGUAGE_STORAGE_KEY = "achamanLanguage";
@@ -267,6 +268,42 @@ function renderPrograms() {
 }
 
 // ---------- CONTACT FORM ----------
+// The site has no server, so the form hands the message to WhatsApp (or email)
+// and the visitor presses send there. Do not show "message received" here:
+// this page cannot know whether the message was actually sent.
+const INQUIRY_LABELS = {
+  general: "General Inquiry",
+  research: "Research & Consultancy",
+  training: "Teacher Training / Program Collaboration",
+  sikshak: "Shikshak Sewa Preparation"
+};
+
+function buildContactMessage(form) {
+  const data = new FormData(form);
+  const value = (name) => String(data.get(name) || "").trim();
+  const phone = value("phone");
+
+  return [
+    "New inquiry from the Achaman website",
+    "",
+    `Name: ${value("name")}`,
+    `Email: ${value("email")}`,
+    ...(phone ? [`Phone: ${phone}`] : []),
+    `Type: ${INQUIRY_LABELS[value("type")] || value("type")}`,
+    `Subject: ${value("subject")}`,
+    "",
+    value("message")
+  ].join("\n");
+}
+
+function contactAlertPart(tag, key, href) {
+  const el = document.createElement(tag);
+  el.setAttribute("data-i18n", key); // keeps the text in sync with the language switch
+  el.textContent = translations[currentLanguage][key];
+  if (href) el.href = href;
+  return el;
+}
+
 function initContactForm() {
   const form = document.querySelector("#contact-form");
   const alertBox = document.querySelector("#contact-alert");
@@ -275,14 +312,30 @@ function initContactForm() {
   form.addEventListener("submit", (e) => {
     e.preventDefault();
 
+    const text = buildContactMessage(form);
+    const subject = String(new FormData(form).get("subject") || "").trim();
+    const whatsappUrl = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(text)}`;
+    const mailUrl = `mailto:${CONTACT_EMAIL}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(text.replace(/\n/g, "\r\n"))}`;
+
+    // The form is not cleared, so nothing is lost if WhatsApp does not open.
     if (alertBox) {
-      alertBox.textContent =
-        translations[currentLanguage]["contact.form.success"] || "Message received.";
-      alertBox.classList.add("alert-success");
+      const whatsappLink = contactAlertPart("a", "contact.form.openWhatsapp", whatsappUrl);
+      whatsappLink.target = "_blank";
+      whatsappLink.rel = "noopener";
+
+      alertBox.replaceChildren(
+        contactAlertPart("span", "contact.form.next"),
+        " ",
+        whatsappLink,
+        " · ",
+        contactAlertPart("a", "contact.form.sendEmail", mailUrl)
+      );
+      alertBox.classList.add("alert", "alert-success");
       alertBox.style.display = "block";
+      alertBox.scrollIntoView({ block: "center" });
     }
 
-    form.reset();
+    window.open(whatsappUrl, "_blank", "noopener");
   });
 }
 
