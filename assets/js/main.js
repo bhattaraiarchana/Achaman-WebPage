@@ -37,15 +37,6 @@ const PUBLIC_NOTICES = [
     cta: "See details"
   },
   {
-    title: "Shikshak Sewa support session",
-    category: "Shikshak Sewa",
-    date: "2026-07-02",
-    priority: "Normal",
-    message: "Placeholder notice for learner-focused Shikshak Sewa Aayog preparation as a sub-program.",
-    targetPage: "programs.html",
-    cta: "View support"
-  },
-  {
     title: "Academic workshop notice",
     category: "Workshop",
     date: "2026-07-12",
@@ -56,23 +47,23 @@ const PUBLIC_NOTICES = [
   }
 ];
 
+// The images below are free demo photos (see assets/img/demo/CREDITS.md).
+// Replace them with real, approved Achaman photos.
 const GALLERY_ITEMS = [
-  { title: "Teacher training session", caption: "Placeholder for classroom-focused professional development.", category: "Teacher Training", location: "Kathmandu", date: "2026", relatedProgram: "Teacher Training" },
-  { title: "Municipality education program", caption: "Placeholder for local government collaboration activities.", category: "Municipality Programs", location: "Bagmati Province", date: "2026", relatedProgram: "Capacity Building" },
-  { title: "NGO/INGO collaboration", caption: "Placeholder for partner-led education-development work.", category: "NGO/INGO Collaboration", location: "Nepal", date: "2026", relatedProgram: "Program Design" },
-  { title: "Research activity", caption: "Placeholder for field research and documentation moments.", category: "Research Activities", location: "Field site", date: "2026", relatedProgram: "Research Support" },
-  { title: "Academic workshop", caption: "Placeholder for workshops and academic support programs.", category: "Workshops", location: "Kathmandu", date: "2026", relatedProgram: "Workshop" },
-  { title: "Shikshak Sewa class", caption: "Placeholder for learner-focused preparation support.", category: "Shikshak Sewa Classes", location: "Kathmandu", date: "2026", relatedProgram: "Shikshak Sewa" },
-  { title: "Education event", caption: "Placeholder for public events and stakeholder gatherings.", category: "Events", location: "Nepal", date: "2026", relatedProgram: "Collaboration" }
+  { title: "Teacher training session", caption: "Placeholder for classroom-focused professional development.", category: "Teacher Training", location: "Kathmandu", date: "2026", relatedProgram: "Teacher Training", image: "assets/img/demo/training.jpg", imageAlt: "A presenter speaking to a seated group in a classroom" },
+  { title: "Municipality education program", caption: "Placeholder for local government collaboration activities.", category: "Municipality Programs", location: "Bagmati Province", date: "2026", relatedProgram: "Capacity Building", image: "assets/img/demo/city.jpg", imageAlt: "A view over the rooftops of Kathmandu" },
+  { title: "NGO/INGO collaboration", caption: "Placeholder for partner-led education-development work.", category: "NGO/INGO Collaboration", location: "Nepal", date: "2026", relatedProgram: "Program Design", image: "assets/img/demo/viewpoint.jpg", imageAlt: "Three people sitting together, looking towards snowy mountains" },
+  { title: "Research activity", caption: "Placeholder for field research and documentation moments.", category: "Research Activities", location: "Field site", date: "2026", relatedProgram: "Research Support", image: "assets/img/demo/notebook.jpg", imageAlt: "An open notebook filled with handwritten notes" },
+  { title: "Academic workshop", caption: "Placeholder for workshops and academic support programs.", category: "Workshops", location: "Kathmandu", date: "2026", relatedProgram: "Workshop", image: "assets/img/demo/workshop.jpg", imageAlt: "A workshop group listening to a presenter beside a flip chart" },
+  { title: "Education event", caption: "Placeholder for public events and stakeholder gatherings.", category: "Events", location: "Nepal", date: "2026", relatedProgram: "Collaboration", image: "assets/img/demo/assembly.jpg", imageAlt: "Students gathered on a school playground below wooded hills" }
 ];
 
 const PROGRAMS = [
-  { status: "upcoming", title: "Teacher professional development series", category: "Teacher Training", partnerType: "Municipality / School", partnerOrganization: "To be announced", location: "Kathmandu", districtProvince: "Bagmati Province", date: "Upcoming", summary: "Placeholder for a practical teacher capacity-building program.", cta: "Request collaboration" },
-  { status: "upcoming", title: "Proposal writing clinic", category: "Proposal Writing", partnerType: "NGO / INGO", partnerOrganization: "Open for partners", location: "Online / Kathmandu", districtProvince: "Nepal", date: "Upcoming", summary: "Placeholder support program for concept notes, proposals and documentation.", cta: "Discuss proposal" },
-  { status: "ongoing", title: "Research and documentation support", category: "Research", partnerType: "Education stakeholder", partnerOrganization: "Partner-led", location: "Field-based", districtProvince: "Nepal", date: "Ongoing", summary: "Placeholder for research design, field documentation and reporting support.", cta: "Learn more" },
-  { status: "ongoing", title: "Academic workshop series", category: "Workshop", partnerType: "School / Teacher group", partnerOrganization: "To be updated", location: "Kathmandu", districtProvince: "Bagmati Province", date: "Ongoing", summary: "Placeholder for workshops and academic-support sessions.", cta: "View workshop" },
-  { status: "completed", title: "Sample capacity-building program", category: "Teacher Training", partnerType: "Local government", partnerOrganization: "Sample partner", location: "Nepal", districtProvince: "To be updated", date: "Completed", summary: "Placeholder for completed training and reporting records.", cta: "View summary" },
-  { status: "completed", title: "Shikshak Sewa support batch", category: "Shikshak Sewa", partnerType: "Learner group", partnerOrganization: "Internal sub-program", location: "Kathmandu", districtProvince: "Bagmati Province", date: "Completed", summary: "Placeholder for learner-focused support as one Achaman sub-program.", cta: "View notes" }
+  { status: "upcoming", title: "Teacher professional development series", category: "Teacher Training", partnerType: "Municipality / School", partnerOrganization: "To be announced", location: "Kathmandu", districtProvince: "Bagmati Province", date: "Upcoming", summary: "Placeholder for a practical teacher capacity-building program.", cta: "Request collaboration", image: "assets/img/demo/training.jpg", imageAlt: "A presenter speaking to a seated group in a classroom" },
+  { status: "upcoming", title: "Proposal writing clinic", category: "Proposal Writing", partnerType: "NGO / INGO", partnerOrganization: "Open for partners", location: "Online / Kathmandu", districtProvince: "Nepal", date: "Upcoming", summary: "Placeholder support program for concept notes, proposals and documentation.", cta: "Discuss proposal", image: "assets/img/demo/laptop.jpg", imageAlt: "A person working with a laptop and a notebook" },
+  { status: "ongoing", title: "Research and documentation support", category: "Research", partnerType: "Education stakeholder", partnerOrganization: "Partner-led", location: "Field-based", districtProvince: "Nepal", date: "Ongoing", summary: "Placeholder for research design, field documentation and reporting support.", cta: "Learn more", image: "assets/img/demo/notes.jpg", imageAlt: "Handwritten notes and a highlighter on a desk" },
+  { status: "ongoing", title: "Academic workshop series", category: "Workshop", partnerType: "School / Teacher group", partnerOrganization: "To be updated", location: "Kathmandu", districtProvince: "Bagmati Province", date: "Ongoing", summary: "Placeholder for workshops and academic-support sessions.", cta: "View workshop", image: "assets/img/demo/workshop.jpg", imageAlt: "A workshop group listening to a presenter beside a flip chart" },
+  { status: "completed", title: "Sample capacity-building program", category: "Teacher Training", partnerType: "Local government", partnerOrganization: "Sample partner", location: "Nepal", districtProvince: "To be updated", date: "Completed", summary: "Placeholder for completed training and reporting records.", cta: "View summary", image: "assets/img/demo/conference.jpg", imageAlt: "A speaker presenting to a group in a lecture room" }
 ];
 
 
@@ -244,8 +235,12 @@ function initNoticeFilters() {
   });
 }
 
+function cardPhoto(item) {
+  return `<div class="photo"><img src="${item.image}" alt="${item.imageAlt}" loading="lazy" /></div>`;
+}
+
 function galleryCard(item) {
-  return `<article class="gallery-card"><div class="gallery-placeholder-box"><i class="fa-regular fa-image"></i></div><div class="gallery-card-body"><span>${item.category}</span><h3>${item.title}</h3><p>${item.caption}</p><dl><div><dt>Location</dt><dd>${item.location}</dd></div><div><dt>Date</dt><dd>${item.date}</dd></div><div><dt>Program</dt><dd>${item.relatedProgram}</dd></div></dl></div></article>`;
+  return `<article class="gallery-card">${cardPhoto(item)}<div class="gallery-card-body"><span>${item.category}</span><h3>${item.title}</h3><p>${item.caption}</p><dl><div><dt>Location</dt><dd>${item.location}</dd></div><div><dt>Date</dt><dd>${item.date}</dd></div><div><dt>Program</dt><dd>${item.relatedProgram}</dd></div></dl></div></article>`;
 }
 
 function renderGallery() {
@@ -263,7 +258,7 @@ function renderGallery() {
 function renderPrograms() {
   document.querySelectorAll("[data-program-list]").forEach((container) => {
     const status = container.getAttribute("data-program-list");
-    container.innerHTML = PROGRAMS.filter((program) => program.status === status).map((program) => `<article class="program-card"><div class="program-card-meta"><span>${program.category}</span><span>${program.status}</span></div><h3>${program.title}</h3><p>${program.summary}</p><dl><div><dt>Partner type</dt><dd>${program.partnerType}</dd></div><div><dt>Partner</dt><dd>${program.partnerOrganization}</dd></div><div><dt>Location</dt><dd>${program.location}</dd></div><div><dt>District/Province</dt><dd>${program.districtProvince}</dd></div><div><dt>Date</dt><dd>${program.date}</dd></div></dl><a class="btn btn-outline" href="contact.html">${program.cta}</a></article>`).join("");
+    container.innerHTML = PROGRAMS.filter((program) => program.status === status).map((program) => `<article class="program-card">${cardPhoto(program)}<div class="program-card-body"><div class="program-card-meta"><span>${program.category}</span><span>${program.status}</span></div><h3>${program.title}</h3><p>${program.summary}</p><dl><div><dt>Partner type</dt><dd>${program.partnerType}</dd></div><div><dt>Partner</dt><dd>${program.partnerOrganization}</dd></div><div><dt>Location</dt><dd>${program.location}</dd></div><div><dt>District/Province</dt><dd>${program.districtProvince}</dd></div><div><dt>Date</dt><dd>${program.date}</dd></div></dl><a class="btn btn-outline" href="contact.html">${program.cta}</a></div></article>`).join("");
   });
 }
 
@@ -274,8 +269,7 @@ function renderPrograms() {
 const INQUIRY_LABELS = {
   general: "General Inquiry",
   research: "Research & Consultancy",
-  training: "Teacher Training / Program Collaboration",
-  sikshak: "Shikshak Sewa Preparation"
+  training: "Teacher Training / Program Collaboration"
 };
 
 function buildContactMessage(form) {
