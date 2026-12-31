@@ -606,6 +606,16 @@ textarea:focus {
   color: #047857;
 }
 
+.theme-dark .alert-success {
+  color: #6ee7b7;
+}
+
+.alert a {
+  color: inherit;
+  font-weight: 600;
+  text-decoration: underline;
+}
+
 /* ========================
    NEW IMPROVED FOOTER
 =========================*/
