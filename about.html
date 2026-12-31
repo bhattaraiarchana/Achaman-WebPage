@@ -4,6 +4,10 @@
     <meta charset="UTF-8" />
     <title>Achaman Creative Solutions | About</title>
     <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="icon" type="image/png" href="assets/img/favicon.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" />
     <link rel="stylesheet" href="assets/css/styles.css" />
     <link
       rel="stylesheet"
@@ -31,7 +35,7 @@
     <header class="navbar">
       <div class="container nav-inner">
         <div class="brand">
-          <img src="assets/img/logo.png" alt="Achaman Creative Solutions logo" />
+          <img src="assets/img/logo-small.png" alt="Achaman Creative Solutions logo" />
           <div class="brand-text">
             <span class="brand-name-ne">आचमन</span>
             <span class="brand-name-en">CREATIVE SOLUTIONS</span>
@@ -60,35 +64,34 @@
     </header>
 
     <main>
-      <section class="section page-hero">
+      <section class="page-hero">
+        <img class="page-hero-img" src="assets/img/demo/banner-fields.jpg" alt="" />
         <div class="container">
-          <div class="section-header section-header-left">
-            <span class="eyebrow">Education-development organization</span>
-            <h1 class="section-title" data-i18n="about.title">About Achaman Creative Solutions</h1>
-            <p class="section-subtitle section-subtitle-narrow" data-i18n="about.intro">
-              Achaman Creative Solutions Pvt. Ltd. is an education-development and academic-support organization based in Nepal.
-            </p>
-          </div>
+          <span class="eyebrow">Education-development organization</span>
+          <h1 class="section-title" data-i18n="about.title">About Achaman Creative Solutions</h1>
+          <p class="section-subtitle section-subtitle-narrow" data-i18n="about.intro">Achaman Creative Solutions Pvt. Ltd. is an education-development and academic-support organization based in Nepal.</p>
         </div>
       </section>
 
-      <section class="section section-compact about-overview-section">
-        <div class="container about-overview-grid">
-          <article class="about-lead-card">
-            <h2>Who we are</h2>
-            <p>
-              Achaman supports teacher training, research, proposal writing, documentation, educational program design and collaborative learning programs for education stakeholders across Nepal.
-            </p>
-            <p>
-              The organization works with NGOs, INGOs, gaupalikas, municipalities, schools, teachers, researchers and academic communities to strengthen practical education-development initiatives.
-            </p>
-          </article>
+      <section class="section">
+        <div class="container">
+          <div class="split">
+            <div class="split-text">
+              <h2>Who we are</h2>
+              <p>Achaman supports teacher training, research, proposal writing, documentation, educational program design and collaborative learning programs for education stakeholders across Nepal.</p>
+              <p>The organization works with NGOs, INGOs, gaupalikas, municipalities, schools, teachers, researchers and academic communities to strengthen practical education-development initiatives.</p>
+            </div>
+            <div class="photo-feature">
+              <div class="photo"><img src="assets/img/demo/courtyard.jpg" alt="School buildings around a courtyard in the evening light" loading="lazy" /></div>
+              <div class="photo"><img src="assets/img/demo/writing.jpg" alt="Hands writing in a notebook" loading="lazy" /></div>
+            </div>
+          </div>
           <div class="about-values-grid">
-            <article class="info-card accent-card">
+            <article class="info-card">
               <h3>Mission</h3>
               <p>To support stronger education systems through teacher capacity building, research-informed planning, proposal writing, documentation and collaborative learning programs.</p>
             </article>
-            <article class="info-card accent-card">
+            <article class="info-card">
               <h3>Vision</h3>
               <p>Inclusive, reflective and locally responsive education practices led by capable teachers, institutions and learning communities across Nepal.</p>
             </article>
@@ -98,22 +101,22 @@
 
       <section class="section section-soft">
         <div class="container">
-          <div class="section-header section-header-left">
+          <div class="section-header">
             <h2 class="section-title">What Achaman does</h2>
             <p class="section-subtitle section-subtitle-narrow">Focused institutional and academic support for education-development work.</p>
           </div>
           <div class="grid-3">
-            <article class="card"><h3 class="card-title">Teacher training and capacity building</h3><p class="card-text">Design and facilitation of practical training, reflective teaching support and school-level professional development.</p></article>
-            <article class="card"><h3 class="card-title">Research and documentation</h3><p class="card-text">Support for study design, tools, field documentation, reporting and learning documentation for education programs.</p></article>
-            <article class="card"><h3 class="card-title">Proposal writing and program design</h3><p class="card-text">Concept notes, proposals, implementation frameworks and partner-ready education-development documentation.</p></article>
+            <article class="card"><div class="photo"><img src="assets/img/demo/training.jpg" alt="A presenter speaking to a seated group in a classroom" loading="lazy" /></div><div class="card-body"><h3 class="card-title">Teacher training and capacity building</h3><p class="card-text">Design and facilitation of practical training, reflective teaching support and school-level professional development.</p></div></article>
+            <article class="card"><div class="photo"><img src="assets/img/demo/notebook.jpg" alt="An open notebook filled with handwritten notes" loading="lazy" /></div><div class="card-body"><h3 class="card-title">Research and documentation</h3><p class="card-text">Support for study design, tools, field documentation, reporting and learning documentation for education programs.</p></div></article>
+            <article class="card"><div class="photo"><img src="assets/img/demo/laptop.jpg" alt="A person working with a laptop and a notebook" loading="lazy" /></div><div class="card-body"><h3 class="card-title">Proposal writing and program design</h3><p class="card-text">Concept notes, proposals, implementation frameworks and partner-ready education-development documentation.</p></div></article>
           </div>
         </div>
       </section>
 
       <section class="section">
-        <div class="container split-panel">
-          <div>
-            <h2 class="section-title">Who Achaman works with</h2>
+        <div class="container split">
+          <div class="split-text">
+            <h2>Who Achaman works with</h2>
             <ul class="list-check">
               <li>NGOs and INGOs developing education projects and learning interventions.</li>
               <li>Gaupalikas, municipalities and local education units planning teacher-support activities.</li>
@@ -121,22 +124,19 @@
               <li>Researchers, students and education stakeholders needing academic and documentation support.</li>
             </ul>
           </div>
-          <div>
-            <h2 class="section-title">Why Achaman exists</h2>
-            <p class="section-subtitle">
-              Education programs often need a bridge between classroom realities, research evidence, proposal requirements and field documentation. Achaman exists to provide that practical bridge while keeping Shikshak Sewa Aayog preparation as one learner-support sub-program—not the organization’s whole identity.
-            </p>
+          <div class="split-text">
+            <h2>Why Achaman exists</h2>
+            <p>Education programs often need a bridge between classroom realities, research evidence, proposal requirements and field documentation. Achaman exists to provide that practical bridge.</p>
           </div>
         </div>
       </section>
 
-      <section class="section section-soft">
-        <div class="container trust-callout">
-          <div>
-            <span class="eyebrow">Team and trust</span>
-            <h2 class="section-title">Led by education and research professionals</h2>
-            <p class="section-subtitle section-subtitle-narrow">Meet the people supporting Achaman’s training, research and academic-support work.</p>
-          </div>
+      <section class="cta-band">
+        <div class="cta-photo" aria-hidden="true"><img src="assets/img/demo/banner-terraces.jpg" alt="" loading="lazy" /></div>
+        <div class="container cta-inner">
+          <span class="eyebrow">Team and trust</span>
+          <h2>Led by education and research professionals</h2>
+          <p>Meet the people supporting Achaman’s training, research and academic-support work.</p>
           <a class="btn btn-primary" href="team.html">Meet the team</a>
         </div>
       </section>
@@ -167,7 +167,7 @@
           <h4>Connect with us</h4>
           <div class="footer-social-icons">
             <!-- TODO: replace with official Facebook page URL before showing a public Facebook link. -->
-            <a href="https://wa.me/9779848023682" class="footer-icon-btn wa-btn"><i class="fa-brands fa-whatsapp"></i></a>
+            <a href="https://wa.me/9779848023682" class="footer-icon-btn wa-btn" aria-label="Chat on WhatsApp"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i></a>
           </div>
         </div>
       </div>
@@ -180,5 +180,6 @@
 
     <script src="assets/js/i18n.js"></script>
     <script src="assets/js/main.js"></script>
+    <script src="assets/js/motion.js"></script>
   </body>
 </html>

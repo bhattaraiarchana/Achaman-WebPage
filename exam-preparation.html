@@ -4,6 +4,10 @@
     <meta charset="UTF-8" />
     <title>Achaman | Programs</title>
     <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="icon" type="image/png" href="assets/img/favicon.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" />
     <link rel="stylesheet" href="assets/css/styles.css" />
     <link
       rel="stylesheet"
@@ -31,7 +35,7 @@
     <header class="navbar">
       <div class="container nav-inner">
         <div class="brand">
-          <img src="assets/img/logo.png" alt="Achaman Creative Solutions logo" />
+          <img src="assets/img/logo-small.png" alt="Achaman Creative Solutions logo" />
           <div class="brand-text">
             <span class="brand-name-ne">आचमन</span>
             <span class="brand-name-en">CREATIVE SOLUTIONS</span>
@@ -59,7 +63,17 @@
       </div>
     </header>
 
-    <main><section class="section"><div class="container"><div class="section-header section-header-left"><h1 class="section-title" data-i18n="programs.title"></h1><p class="section-subtitle section-subtitle-narrow" data-i18n="programs.sub"></p></div><div class="grid-3"><article class="card"><h3 class="card-title" data-i18n="home.featured.1.title"></h3><p class="card-text" data-i18n="home.featured.1.text"></p></article><article class="card"><h3 class="card-title" data-i18n="home.featured.2.title"></h3><p class="card-text" data-i18n="home.featured.2.text"></p></article><article class="card"><h3 class="card-title" data-i18n="home.service.shikshak.title"></h3><p class="card-text" data-i18n="home.service.shikshak.text"></p></article></div></div></section></main>
+    <main>
+      <section class="page-hero">
+        <img class="page-hero-img" src="assets/img/demo/banner-writing.jpg" alt="" />
+        <div class="container">
+          <h1 class="section-title" data-i18n="programs.title"></h1>
+          <p class="section-subtitle section-subtitle-narrow" data-i18n="programs.sub"></p>
+        </div>
+      </section>
+
+      <section class="section"><div class="container"><div class="program-grid"><article class="card"><div class="photo"><img src="assets/img/demo/training.jpg" alt="A presenter speaking to a seated group in a classroom" loading="lazy" /></div><div class="card-body"><h3 class="card-title" data-i18n="home.featured.1.title"></h3><p class="card-text" data-i18n="home.featured.1.text"></p></div></article><article class="card"><div class="photo"><img src="assets/img/demo/laptop.jpg" alt="A person working with a laptop and a notebook" loading="lazy" /></div><div class="card-body"><h3 class="card-title" data-i18n="home.featured.2.title"></h3><p class="card-text" data-i18n="home.featured.2.text"></p></div></article></div></div></section>
+    </main>
 
     <footer class="site-footer">
       <div class="container footer-inner">
@@ -86,7 +100,7 @@
           <h4>Connect with us</h4>
           <div class="footer-social-icons">
             <!-- TODO: replace with official Facebook page URL before showing a public Facebook link. -->
-            <a href="https://wa.me/9779848023682" class="footer-icon-btn wa-btn"><i class="fa-brands fa-whatsapp"></i></a>
+            <a href="https://wa.me/9779848023682" class="footer-icon-btn wa-btn" aria-label="Chat on WhatsApp"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i></a>
           </div>
         </div>
       </div>
@@ -99,5 +113,6 @@
 
     <script src="assets/js/i18n.js"></script>
     <script src="assets/js/main.js"></script>
+    <script src="assets/js/motion.js"></script>
   </body>
 </html>

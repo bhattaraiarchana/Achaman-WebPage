@@ -4,6 +4,10 @@
     <meta charset="UTF-8" />
     <title>Achaman Creative Solutions | Home</title>
     <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="icon" type="image/png" href="assets/img/favicon.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" />
     <link rel="stylesheet" href="assets/css/styles.css" />
     <link
       rel="stylesheet"
@@ -31,7 +35,7 @@
     <header class="navbar">
       <div class="container nav-inner">
         <div class="brand">
-          <img src="assets/img/logo.png" alt="Achaman Creative Solutions logo" />
+          <img src="assets/img/logo-small.png" alt="Achaman Creative Solutions logo" />
           <div class="brand-text">
             <span class="brand-name-ne">आचमन</span>
             <span class="brand-name-en">CREATIVE SOLUTIONS</span>
@@ -60,30 +64,48 @@
     </header>
 
     <main>
-      <section class="hero hero-institutional">
-        <div class="container hero-grid">
-          <div>
-            <div class="badge" data-i18n="home.badge">Education-development and academic support</div>
-            <h1 class="hero-title" data-i18n="home.heroTitle">Strengthening education development in Nepal through training, research and collaboration.</h1>
-            <p class="hero-subtitle" data-i18n="home.heroSubtitle">Achaman Creative Solutions supports teacher training, research, proposal writing, documentation and collaborative learning programs with NGOs, INGOs, local governments, schools, teachers, researchers and education stakeholders.</p>
-            <div class="hero-actions">
-              <a href="programs.html" class="btn btn-primary" data-i18n="home.cta.programs">View our programs</a>
-              <a href="contact.html" class="btn btn-outline" data-i18n="home.cta.collab">Get in touch</a>
-              <a href="notices.html" class="btn btn-outline" data-i18n="home.cta.notices">Latest notices</a>
-            </div>
-            <!-- Placeholder impact numbers: verify and replace with confirmed Achaman data when available. -->
-            <div class="impact-strip" aria-label="Placeholder organizational impact numbers to verify">
-              <div><strong>10+</strong><span>Years active</span></div>
-              <div><strong>7</strong><span>Provinces served</span></div>
-              <div><strong>500+</strong><span>Teachers trained</span></div>
-              <div><strong>30+</strong><span>Institutions reached</span></div>
-            </div>
+      <section class="hero">
+        <div class="hero-media" aria-hidden="true">
+          <div class="hero-slide is-active"><img src="assets/img/demo/hero-school.jpg" alt="" fetchpriority="high" /></div>
+          <div class="hero-slide"><img data-src="assets/img/demo/hero-courtyard.jpg" alt="" /></div>
+          <div class="hero-slide"><img data-src="assets/img/demo/hero-terraces.jpg" alt="" /></div>
+        </div>
+        <div class="container hero-content">
+          <div class="badge" data-i18n="home.badge">Education-development and academic support</div>
+          <h1 class="hero-title" data-i18n="home.heroTitle">Strengthening education development in Nepal through training, research and collaboration.</h1>
+          <p class="hero-subtitle" data-i18n="home.heroSubtitle">Achaman Creative Solutions supports teacher training, research, proposal writing, documentation and collaborative learning programs with NGOs, INGOs, local governments, schools, teachers, researchers and education stakeholders.</p>
+          <div class="hero-actions">
+            <a href="programs.html" class="btn btn-primary" data-i18n="home.cta.programs">View our programs</a>
+            <a href="contact.html" class="btn btn-outline" data-i18n="home.cta.collab">Get in touch</a>
+            <a href="notices.html" class="btn btn-outline" data-i18n="home.cta.notices">Latest notices</a>
           </div>
-          <aside class="hero-card institutional-card">
+        </div>
+        <button class="hero-pause" type="button" aria-label="Pause photo slideshow"><i class="fa-solid fa-pause" aria-hidden="true"></i></button>
+      </section>
+
+      <section class="impact">
+        <div class="container">
+          <!-- Placeholder impact numbers: verify and replace with confirmed Achaman data when available. -->
+          <div class="impact-strip" aria-label="Placeholder organizational impact numbers to verify">
+            <div><strong>10+</strong><span>Years active</span></div>
+            <div><strong>7</strong><span>Provinces served</span></div>
+            <div><strong>500+</strong><span>Teachers trained</span></div>
+            <div><strong>30+</strong><span>Institutions reached</span></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container split">
+          <div class="split-text">
             <span class="eyebrow">Education-development partner</span>
-            <h2 class="hero-card-title">Training, research and documentation support</h2>
-            <p class="hero-card-text">A public-facing organization for institutional collaboration, academic support and learning programs across Nepal.</p>
-          </aside>
+            <h2>Training, research and documentation support</h2>
+            <p>A public-facing organization for institutional collaboration, academic support and learning programs across Nepal.</p>
+          </div>
+          <div class="photo-feature">
+            <div class="photo"><img src="assets/img/demo/training.jpg" alt="A presenter speaking to a seated group in a classroom" loading="lazy" /></div>
+            <div class="photo"><img src="assets/img/demo/notes.jpg" alt="Handwritten notes and a highlighter on a desk" loading="lazy" /></div>
+          </div>
         </div>
       </section>
 
@@ -95,31 +117,88 @@
         </div>
       </section>
 
-      <section class="section section-soft trust-section">
+      <section class="section section-soft">
         <div class="container">
-          <div class="section-header section-header-left">
+          <div class="section-header">
             <span class="eyebrow">Credibility</span>
             <h2 class="section-title">Trusted by education partners and learning communities</h2>
             <p class="section-subtitle section-subtitle-narrow">Use these clearly labeled placeholders until verified partner names, photos and participant quotes are ready.</p>
           </div>
           <div class="trust-grid">
-            <article class="trust-card"><i class="fa-solid fa-handshake"></i><h3>Partner organizations placeholder</h3><p>Add verified NGO, INGO, school, municipality or gaupalika collaboration details here.</p></article>
-            <article class="trust-card"><i class="fa-solid fa-quote-left"></i><h3>Participant testimonial placeholder</h3><p>“Add a real quote from a teacher, school leader, or training participant here.”</p></article>
-            <article class="trust-card"><i class="fa-solid fa-camera-retro"></i><h3>Training photo/documentation placeholder</h3><p>Add verified training photos, reports or documentation snapshots after approval.</p></article>
-            <article class="trust-card"><i class="fa-solid fa-file-signature"></i><h3>Collaboration proof placeholder</h3><p>Add confirmed letters, event references or public collaboration notes when available.</p></article>
+            <article class="trust-card"><i class="fa-solid fa-handshake" aria-hidden="true"></i><h3>Partner organizations placeholder</h3><p>Add verified NGO, INGO, school, municipality or gaupalika collaboration details here.</p></article>
+            <article class="trust-card"><i class="fa-solid fa-quote-left" aria-hidden="true"></i><h3>Participant testimonial placeholder</h3><p>“Add a real quote from a teacher, school leader, or training participant here.”</p></article>
+            <article class="trust-card"><i class="fa-solid fa-camera-retro" aria-hidden="true"></i><h3>Training photo/documentation placeholder</h3><p>Add verified training photos, reports or documentation snapshots after approval.</p></article>
+            <article class="trust-card"><i class="fa-solid fa-file-signature" aria-hidden="true"></i><h3>Collaboration proof placeholder</h3><p>Add confirmed letters, event references or public collaboration notes when available.</p></article>
           </div>
         </div>
       </section>
 
-      <section class="section"><div class="container"><div class="section-header section-header-left"><h2 class="section-title" data-i18n="home.work.title">Who We Work With</h2><p class="section-subtitle section-subtitle-narrow" data-i18n="home.work.sub">Achaman works with institutions and learners committed to practical education improvement.</p></div><div class="grid-3"><article class="card"><h3 class="card-title" data-i18n="home.work.ngo.title">NGOs / INGOs</h3><p class="card-text" data-i18n="home.work.ngo.text">Program design, training delivery, field documentation and education-development support.</p></article><article class="card"><h3 class="card-title" data-i18n="home.work.local.title">Gaupalikas / Municipalities</h3><p class="card-text" data-i18n="home.work.local.text">Local education plans, teacher capacity building and school-support programs.</p></article><article class="card"><h3 class="card-title" data-i18n="home.work.schools.title">Schools</h3><p class="card-text" data-i18n="home.work.schools.text">Workshops, classroom improvement initiatives and academic support activities.</p></article><article class="card"><h3 class="card-title" data-i18n="home.work.teachers.title">Teachers</h3><p class="card-text" data-i18n="home.work.teachers.text">Professional development, pedagogy, assessment and reflective teaching practice.</p></article><article class="card"><h3 class="card-title" data-i18n="home.work.researchers.title">Researchers</h3><p class="card-text" data-i18n="home.work.researchers.text">Research design, tools, documentation, reporting and academic collaboration.</p></article><article class="card"><h3 class="card-title" data-i18n="home.work.students.title">Students / Shikshak Sewa candidates</h3><p class="card-text" data-i18n="home.work.students.text">Learner-focused academic support and preparation as one sub-program.</p></article></div></div></section>
+      <section class="section">
+        <div class="container">
+          <div class="section-header">
+            <h2 class="section-title" data-i18n="home.work.title">Who We Work With</h2>
+            <p class="section-subtitle section-subtitle-narrow" data-i18n="home.work.sub">Achaman works with institutions and learners committed to practical education improvement.</p>
+          </div>
+          <div class="theme-grid">
+            <article class="theme-item"><i class="fa-solid fa-people-group" aria-hidden="true"></i><h3 class="card-title" data-i18n="home.work.ngo.title">NGOs / INGOs</h3><p class="card-text" data-i18n="home.work.ngo.text">Program design, training delivery, field documentation and education-development support.</p></article>
+            <article class="theme-item"><i class="fa-solid fa-landmark" aria-hidden="true"></i><h3 class="card-title" data-i18n="home.work.local.title">Gaupalikas / Municipalities</h3><p class="card-text" data-i18n="home.work.local.text">Local education plans, teacher capacity building and school-support programs.</p></article>
+            <article class="theme-item"><i class="fa-solid fa-school" aria-hidden="true"></i><h3 class="card-title" data-i18n="home.work.schools.title">Schools</h3><p class="card-text" data-i18n="home.work.schools.text">Workshops, classroom improvement initiatives and academic support activities.</p></article>
+            <article class="theme-item"><i class="fa-solid fa-chalkboard-user" aria-hidden="true"></i><h3 class="card-title" data-i18n="home.work.teachers.title">Teachers</h3><p class="card-text" data-i18n="home.work.teachers.text">Professional development, pedagogy, assessment and reflective teaching practice.</p></article>
+            <article class="theme-item"><i class="fa-solid fa-magnifying-glass-chart" aria-hidden="true"></i><h3 class="card-title" data-i18n="home.work.researchers.title">Researchers</h3><p class="card-text" data-i18n="home.work.researchers.text">Research design, tools, documentation, reporting and academic collaboration.</p></article>
+            <article class="theme-item"><i class="fa-solid fa-user-graduate" aria-hidden="true"></i><h3 class="card-title" data-i18n="home.work.students.title">Students</h3><p class="card-text" data-i18n="home.work.students.text">Learner-focused academic support.</p></article>
+          </div>
+        </div>
+      </section>
 
-      <section class="section section-soft"><div class="container"><div class="section-header section-header-left"><h2 class="section-title" data-i18n="home.services.title">Core Services</h2><p class="section-subtitle section-subtitle-narrow" data-i18n="home.services.sub">Focused support for education-development programs, academic work and collaborative implementation.</p></div><div class="grid-3"><article class="card"><h3 class="card-title" data-i18n="home.service.training.title">Teacher Training & Capacity Building</h3><p class="card-text" data-i18n="home.service.training.text">Practical training for teachers, school leaders and education facilitators.</p></article><article class="card"><h3 class="card-title" data-i18n="home.service.research.title">Research Support</h3><p class="card-text" data-i18n="home.service.research.text">Study design, tools, field documentation, data support and reporting guidance.</p></article><article class="card"><h3 class="card-title" data-i18n="home.service.proposal.title">Proposal Writing & Documentation</h3><p class="card-text" data-i18n="home.service.proposal.text">Concept notes, proposals, reports and institutional documentation.</p></article><article class="card"><h3 class="card-title" data-i18n="home.service.design.title">Educational Program Design</h3><p class="card-text" data-i18n="home.service.design.text">Context-sensitive program frameworks for education-development partners.</p></article><article class="card"><h3 class="card-title" data-i18n="home.service.workshops.title">Workshops & Academic Programs</h3><p class="card-text" data-i18n="home.service.workshops.text">Short courses, workshops and learning events for academic communities.</p></article><article class="card"><h3 class="card-title" data-i18n="home.service.shikshak.title">Shikshak Sewa Aayog Preparation</h3><p class="card-text" data-i18n="home.service.shikshak.text">Learner-focused preparation offered as one sub-program, not the whole organizational identity.</p></article></div><div class="section-actions"><a href="services.html" class="btn btn-primary">View all services</a></div></div></section>
+      <section class="section section-soft">
+        <div class="container">
+          <div class="section-header">
+            <h2 class="section-title" data-i18n="home.services.title">Core Services</h2>
+            <p class="section-subtitle section-subtitle-narrow" data-i18n="home.services.sub">Focused support for education-development programs, academic work and collaborative implementation.</p>
+          </div>
+          <div class="grid-3">
+            <article class="card"><div class="photo"><img src="assets/img/demo/training.jpg" alt="A presenter speaking to a seated group in a classroom" loading="lazy" /></div><div class="card-body"><h3 class="card-title" data-i18n="home.service.training.title">Teacher Training & Capacity Building</h3><p class="card-text" data-i18n="home.service.training.text">Practical training for teachers, school leaders and education facilitators.</p></div></article>
+            <article class="card"><div class="photo"><img src="assets/img/demo/notes.jpg" alt="Handwritten notes and a highlighter on a desk" loading="lazy" /></div><div class="card-body"><h3 class="card-title" data-i18n="home.service.research.title">Research Support</h3><p class="card-text" data-i18n="home.service.research.text">Study design, tools, field documentation, data support and reporting guidance.</p></div></article>
+            <article class="card"><div class="photo"><img src="assets/img/demo/laptop.jpg" alt="A person working with a laptop and a notebook" loading="lazy" /></div><div class="card-body"><h3 class="card-title" data-i18n="home.service.proposal.title">Proposal Writing & Documentation</h3><p class="card-text" data-i18n="home.service.proposal.text">Concept notes, proposals, reports and institutional documentation.</p></div></article>
+            <article class="card"><div class="photo"><img src="assets/img/demo/courtyard.jpg" alt="School buildings around a courtyard in the evening light" loading="lazy" /></div><div class="card-body"><h3 class="card-title" data-i18n="home.service.design.title">Educational Program Design</h3><p class="card-text" data-i18n="home.service.design.text">Context-sensitive program frameworks for education-development partners.</p></div></article>
+            <article class="card"><div class="photo"><img src="assets/img/demo/workshop.jpg" alt="A workshop group listening to a presenter beside a flip chart" loading="lazy" /></div><div class="card-body"><h3 class="card-title" data-i18n="home.service.workshops.title">Workshops & Academic Programs</h3><p class="card-text" data-i18n="home.service.workshops.text">Short courses, workshops and learning events for academic communities.</p></div></article>
+          </div>
+          <div class="section-actions"><a href="services.html" class="btn btn-primary">View all services</a></div>
+        </div>
+      </section>
 
-      <section class="section gallery-preview-section"><div class="container"><div class="section-header section-header-left"><span class="eyebrow">Field moments</span><h2 class="section-title" data-i18n="home.gallery.title">Gallery Preview</h2><p class="section-subtitle section-subtitle-narrow" data-i18n="home.gallery.sub">Photos from trainings, workshops and field-based learning activities will appear here.</p></div><div class="gallery-grid gallery-grid-featured" data-gallery-preview><article class="gallery-card"><div class="gallery-placeholder-box"><i class="fa-regular fa-image"></i></div><div class="gallery-card-body"><span>Teacher Training</span><h3>Teacher training session</h3><p>Placeholder for classroom-focused professional development.</p><dl><div><dt>Location</dt><dd>Kathmandu</dd></div><div><dt>Date</dt><dd>2026</dd></div></dl></div></article></div><div class="section-actions"><a href="gallery.html" class="btn btn-primary">View gallery</a></div></div></section>
+      <section class="section">
+        <div class="container">
+          <div class="section-header">
+            <span class="eyebrow">Field moments</span>
+            <h2 class="section-title" data-i18n="home.gallery.title">Gallery Preview</h2>
+            <p class="section-subtitle section-subtitle-narrow" data-i18n="home.gallery.sub">Photos from trainings, workshops and field-based learning activities will appear here.</p>
+          </div>
+          <div class="gallery-grid" data-gallery-preview></div>
+          <div class="section-actions"><a href="gallery.html" class="btn btn-primary">View gallery</a></div>
+        </div>
+      </section>
 
-      <section class="section section-soft"><div class="container"><div class="section-header section-header-left"><span class="eyebrow">Announcements</span><h2 class="section-title" data-i18n="home.notices.title">Latest Notices</h2><p class="section-subtitle section-subtitle-narrow" data-i18n="home.notices.sub">Program updates and announcements for partners and learners.</p></div><div class="notice-grid" data-latest-notices><article class="notice-card"><div class="notice-card-meta"><span>Training</span><span>2026-06-10</span></div><h3>Teacher training collaboration notice</h3><p>Placeholder notice for upcoming teacher capacity-building collaboration.</p><div class="notice-card-footer"><strong>Urgent</strong><a href="programs.html">View program</a></div></article><article class="notice-card"><div class="notice-card-meta"><span>Research</span><span>2026-06-18</span></div><h3>Research support orientation</h3><p>Placeholder announcement for research design and documentation support.</p><div class="notice-card-footer"><strong>Normal</strong><a href="research-innovation.html">Learn more</a></div></article><article class="notice-card"><div class="notice-card-meta"><span>Proposal Writing</span><span>2026-06-25</span></div><h3>Proposal writing clinic</h3><p>Placeholder notice for proposal-writing support.</p><div class="notice-card-footer"><strong>Normal</strong><a href="research-innovation.html">See details</a></div></article></div><div class="section-actions"><a href="notices.html" class="btn btn-primary">View all notices</a></div></div></section>
+      <section class="section section-soft">
+        <div class="container">
+          <div class="section-header">
+            <span class="eyebrow">Announcements</span>
+            <h2 class="section-title" data-i18n="home.notices.title">Latest Notices</h2>
+            <p class="section-subtitle section-subtitle-narrow" data-i18n="home.notices.sub">Program updates and announcements for partners and learners.</p>
+          </div>
+          <div class="notice-grid" data-latest-notices></div>
+          <div class="section-actions"><a href="notices.html" class="btn btn-primary">View all notices</a></div>
+        </div>
+      </section>
 
-      <section class="section"><div class="container cta-panel"><div><h2 data-i18n="home.contact.title">Plan a collaboration with Achaman</h2><p data-i18n="home.contact.text">NGOs, INGOs, municipalities, gaupalikas, schools and education stakeholders can contact us to discuss training, research, proposal-writing and learning programs.</p></div><a href="contact.html" class="btn btn-primary">Get in touch</a></div></section>
+      <section class="cta-band">
+        <div class="cta-photo" aria-hidden="true"><img src="assets/img/demo/banner-fields.jpg" alt="" loading="lazy" /></div>
+        <div class="container cta-inner">
+          <h2 data-i18n="home.contact.title">Plan a collaboration with Achaman</h2>
+          <p data-i18n="home.contact.text">NGOs, INGOs, municipalities, gaupalikas, schools and education stakeholders can contact us to discuss training, research, proposal-writing and learning programs.</p>
+          <a href="contact.html" class="btn btn-primary">Get in touch</a>
+        </div>
+      </section>
     </main>
 
     <footer class="site-footer">
@@ -147,7 +226,7 @@
           <h4>Connect with us</h4>
           <div class="footer-social-icons">
             <!-- TODO: replace with official Facebook page URL before showing a public Facebook link. -->
-            <a href="https://wa.me/9779848023682" class="footer-icon-btn wa-btn"><i class="fa-brands fa-whatsapp"></i></a>
+            <a href="https://wa.me/9779848023682" class="footer-icon-btn wa-btn" aria-label="Chat on WhatsApp"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i></a>
           </div>
         </div>
       </div>
@@ -160,5 +239,6 @@
 
     <script src="assets/js/i18n.js"></script>
     <script src="assets/js/main.js"></script>
+    <script src="assets/js/motion.js"></script>
   </body>
 </html>
